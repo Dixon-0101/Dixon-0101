@@ -26,7 +26,7 @@ Transcribe notas de voz, audios, videos y enlaces de TikTok o YouTube; separa ha
 
 ## Herramientas
 
-- **Backend:** Python, TypeScript/Node.js, FastAPI, NestJS, Java/Spring Boot.
+- **Backend:** Python, TypeScript/Node.js, Java, PHP; FastAPI, Flask, NestJS, Spring Boot.
 - **Datos:** PostgreSQL, SQL Server (T-SQL), MySQL, pandas.
 - **Infraestructura y automatización:** Docker, Linux, nginx, Playwright, Appium.
 - **Móvil:** Flutter, Dart (un proyecto pequeño para probar la herramienta).
