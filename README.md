@@ -2,37 +2,36 @@
 
 Desarrollador backend y automatización. Estudio Ingeniería en Sistemas (7.º semestre) y vivo en Venezuela.
 
-Construyo APIs, recolectores de datos y bots que tienen que seguir funcionando sin que nadie los mire. Python, TypeScript/Node.js, PostgreSQL y Docker son las herramientas con las que más trabajo.
+Construyo servicios que corren solos: APIs con pruebas, recolectores que guardan datos 24/7 y bots que atienden a un negocio por WhatsApp o Telegram. Trabajo sobre todo con Python, TypeScript/Node.js, PostgreSQL y Docker.
 
 ## Proyectos
 
-### [rates-api](https://github.com/Dixon-0101/rates-api)
+### [rates-api](https://github.com/Dixon-0101/rates-api) — la tasa del BCV con fecha valor
 
-API de la tasa oficial del BCV. Lee la página pública del BCV cada 15 minutos, aplica la regla de fecha valor (la tasa anunciada para el día siguiente queda separada hasta que rige) y expone tasa actual, historial incremental y conversión entre monedas. FastAPI, PostgreSQL, tokens por cliente y pruebas de integración.
+Lee la página pública del BCV cada 15 minutos y expone tasa vigente, historial y conversión entre monedas. La parte difícil era la regla de fecha valor: la tasa anunciada para el día siguiente queda guardada, pero separada, hasta que rige. FastAPI + PostgreSQL + Docker, con tokens por cliente y 55 pruebas unitarias y de API.
 
-### [affinage](https://github.com/Dixon-0101/affinage)
+### [affinage](https://github.com/Dixon-0101/affinage) — el mercado P2P de Binance, medido
 
-Recolector 24/7 del order book público de Binance P2P (USDT/VES) por banco, pestaña y tramo de monto. Calcula cuánto inventario se consume entre sondeos, guarda ticks y anuncios en PostgreSQL y archiva cada día a `.csv.gz` con verificación de filas y sha256 antes de purgar. Python, PostgreSQL, Docker.
+Recolector 24/7 del order book público (USDT/VES) por banco, pestaña y tramo de monto, que calcula cuánto inventario se consume entre sondeos. Como los datos crudos pesan, cada día vencido se archiva a `.csv.gz` verificando filas, tamaño y sha256 antes de borrarse. Python + PostgreSQL + Docker.
 
-### [desveless-telegram-bot](https://github.com/Dixon-0101/desveless-telegram-bot)
+### [llm-whatsapp-bot-assistant](https://github.com/Dixon-0101/llm-whatsapp-bot-assistant) — un comercio atendido por bot
 
-Bot de Telegram para transcribir y resumir audios, videos y enlaces. Descarga archivos grandes por MTProto (Pyrogram), transcribe con Groq/AssemblyAI, separa hablantes y resume transcripciones largas por fragmentos. Python, MongoDB, Docker.
+Cuenta corriente de clientes, catálogo con inventario, recordatorios y notas de voz. Los comandos fijos funcionan sin LLM; la IA con tool calling se suma como capa opcional, para que el negocio no dependa de un modelo para lo básico. TypeScript + Baileys + PostgreSQL.
 
-### [llm-whatsapp-bot-assistant](https://github.com/Dixon-0101/llm-whatsapp-bot-assistant)
+### [desveless-telegram-bot](https://github.com/Dixon-0101/desveless-telegram-bot) — transcripción de audio y video
 
-Asistente de WhatsApp para pequeños comercios: cuenta corriente de clientes, catálogo con inventario, recordatorios, notas de voz y comprensión de lenguaje natural con LLM y tool calling. TypeScript/Node.js, Baileys, PostgreSQL.
+Transcribe notas de voz, audios, videos y enlaces de TikTok; separa hablantes y resume con IA. Dos proveedores (Groq y AssemblyAI) detrás de la misma interfaz, configurables en caliente. Python + Pyrogram + MongoDB + Docker.
 
 ## Herramientas
 
-- **Backend:** Python, TypeScript/Node.js, FastAPI, NestJS, Java/Spring Boot, PHP.
+- **Backend:** Python, TypeScript/Node.js, FastAPI, NestJS, Java/Spring Boot.
 - **Datos:** PostgreSQL, SQL Server (T-SQL), MySQL, pandas.
-- **Infraestructura:** Docker, Linux, nginx, SSH, Git.
-- **Automatización:** Playwright, Selenium, Appium, web scraping.
+- **Infraestructura y automatización:** Docker, Linux, nginx, Playwright, Appium.
 - **LLM:** APIs compatibles con OpenAI, tool calling, MCP.
 
 ## Contacto
 
+¿Buscás a alguien para backend, datos o automatización? Escribime:
+
 - Email: [dixon.zambrano.dev@gmail.com](mailto:dixon.zambrano.dev@gmail.com)
 - LinkedIn: [in/dixon-zambrano-39a7922bb](https://www.linkedin.com/in/dixon-zambrano-39a7922bb)
-
-Escribime si te interesa algún proyecto o si buscás a alguien para backend o automatización.
