@@ -4,6 +4,8 @@ Desarrollador backend y automatización. Estudio Ingeniería en Sistemas (7.º s
 
 Construyo servicios que corren solos: APIs con pruebas, recolectores que guardan datos 24/7 y bots que atienden a un negocio por WhatsApp o Telegram. Trabajo sobre todo con Python, TypeScript/Node.js, PostgreSQL y Docker.
 
+**Portafolio:** [me.deprecadoporia.com](https://me.deprecadoporia.com)
+
 ## Proyectos
 
 ### [rates-api](https://github.com/Dixon-0101/rates-api) — la tasa del BCV con fecha valor
@@ -20,7 +22,7 @@ Cuenta corriente de clientes, catálogo con inventario, recordatorios y notas de
 
 ### [desveless-telegram-bot](https://github.com/Dixon-0101/desveless-telegram-bot) — transcripción de audio y video
 
-Transcribe notas de voz, audios, videos y enlaces de TikTok; separa hablantes y resume con IA. Dos proveedores (Groq y AssemblyAI) detrás de la misma interfaz, configurables en caliente. Python + Pyrogram + MongoDB + Docker.
+Transcribe notas de voz, audios, videos y enlaces de TikTok o YouTube; separa hablantes y resume con IA. Dos proveedores (Groq y AssemblyAI) detrás de la misma interfaz, configurables en caliente. Python + Pyrogram + MongoDB + Docker.
 
 ## Herramientas
 
