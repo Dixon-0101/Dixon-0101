@@ -1,6 +1,6 @@
 # Dixon Zambrano
 
-Desarrollador backend y automatización. Trabajo como DBA / programador SQL Server en **Atlasoft System** y estudio Ingeniería en Sistemas (7.º semestre). Vivo en Venezuela y trabajo en remoto.
+Desarrollador backend y automatización. Estudio Ingeniería en Sistemas (7.º semestre) y vivo en Venezuela.
 
 Construyo APIs, recolectores de datos y bots que tienen que seguir funcionando sin que nadie los mire. Python, TypeScript/Node.js, PostgreSQL y Docker son las herramientas con las que más trabajo.
 
