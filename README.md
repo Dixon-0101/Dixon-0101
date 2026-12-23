@@ -27,6 +27,7 @@ Transcribe notas de voz, audios, videos y enlaces de TikTok; separa hablantes y 
 - **Backend:** Python, TypeScript/Node.js, FastAPI, NestJS, Java/Spring Boot.
 - **Datos:** PostgreSQL, SQL Server (T-SQL), MySQL, pandas.
 - **Infraestructura y automatización:** Docker, Linux, nginx, Playwright, Appium.
+- **Móvil:** Flutter, Dart (un proyecto pequeño para probar la herramienta).
 - **LLM:** APIs compatibles con OpenAI, tool calling, MCP.
 
 ## Contacto
