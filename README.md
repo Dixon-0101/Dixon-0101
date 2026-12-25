@@ -4,7 +4,11 @@ Desarrollador backend y automatización. Estudio Ingeniería en Sistemas (7.º s
 
 Construyo servicios que corren solos: APIs con pruebas, recolectores que guardan datos 24/7 y bots que atienden a un negocio por WhatsApp o Telegram. Trabajo sobre todo con Python, TypeScript/Node.js, PostgreSQL y Docker.
 
-**Portafolio:** [me.deprecadoporia.com](https://me.deprecadoporia.com)
+**Portafolio:** [me.deprecadoporia.com](https://me.deprecadoporia.com) · [LinkedIn](https://www.linkedin.com/in/dixon-zambrano-39a7922bb) · [Email](mailto:dixon.zambrano.dev@gmail.com)
+
+<a href="https://me.deprecadoporia.com">
+  <img src="assets/portfolio.jpg" alt="Portafolio de Dixon Zambrano" width="100%">
+</a>
 
 ## Proyectos
 
