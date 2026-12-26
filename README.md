@@ -28,6 +28,14 @@ Cuenta corriente de clientes, catálogo con inventario, recordatorios y notas de
 
 Transcribe notas de voz, audios, videos y enlaces de TikTok o YouTube; separa hablantes y resume con IA. Dos proveedores (Groq y AssemblyAI) detrás de la misma interfaz, configurables en caliente. Python + Pyrogram + MongoDB + Docker.
 
+## Servicios
+
+¿Necesitás algo de esto para tu negocio o proyecto? Trabajo con comercios y profesionales independientes:
+
+- [Automatización de WhatsApp para comercios](https://me.deprecadoporia.com/servicios/automatizacion-whatsapp)
+- [APIs y backend a medida](https://me.deprecadoporia.com/servicios/apis-backend)
+- [Webs para profesionales independientes](https://me.deprecadoporia.com/servicios/web-para-profesionales)
+
 ## Herramientas
 
 - **Backend:** Python, TypeScript/Node.js, Java, PHP; FastAPI, Flask, NestJS, Spring Boot.
